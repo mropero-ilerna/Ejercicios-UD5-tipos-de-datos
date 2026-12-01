@@ -30,4 +30,16 @@
  */
 
 // ===== TU CÓDIGO =====
+const productos = [
+  { nombre: "Teclado", precio: 15, disponible: true },
+  { nombre: "Monitor", precio: 120, disponible: true },
+  { nombre: "Ratón", precio: 10, disponible: false },
+  { nombre: "Alfombrilla", precio: 8, disponible: true },
+  { nombre: "Webcam", precio: 20, disponible: true },
+];
+
+const filtrados = productos.filter((producto) => producto.disponible && producto.precio < 20);
+const nombres = filtrados.map((producto) => producto.nombre);
+
+console.log(nombres);
 
