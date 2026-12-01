@@ -20,4 +20,11 @@
  */
 
 // ===== TU CÓDIGO =====
+const ahora = new Date();
+const anio = ahora.getFullYear();
+const diasSemana = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+const diaSemana = diasSemana[ahora.getDay()];
+
+console.log(anio);
+console.log(diaSemana);
 
