@@ -20,4 +20,12 @@
  */
 
 // ===== TU CÓDIGO =====
+const nombreCompleto = "Manuel García López";
+const mayusculas = nombreCompleto.toUpperCase();
+const longitud = nombreCompleto.length;
+const apellido = nombreCompleto.substring(nombreCompleto.indexOf(" ") + 1);
+
+console.log(mayusculas);
+console.log(longitud);
+console.log(apellido);
 
