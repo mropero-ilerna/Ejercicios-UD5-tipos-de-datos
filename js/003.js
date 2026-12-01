@@ -25,4 +25,10 @@
  */
 
 // ===== TU CÓDIGO =====
+const frutas = ["manzana", "plátano", "naranja"];
+frutas.push("fresa");
+frutas.shift();
+
+console.log(frutas);
+console.log(frutas.length);
 
