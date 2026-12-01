@@ -24,4 +24,16 @@
  */
 
 // ===== TU CÓDIGO =====
+const numeros = [3, 7, 2, 8, 1, 4, 10];
+const maximo = Math.max(...numeros);
+const minimo = Math.min(...numeros);
+let suma = 0;
+
+for (let i = 0; i < numeros.length; i++) {
+  suma += numeros[i];
+}
+
+console.log(maximo);
+console.log(minimo);
+console.log(suma);
 
