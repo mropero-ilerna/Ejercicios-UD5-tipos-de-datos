@@ -19,4 +19,16 @@
  */
 
 // ===== TU CÓDIGO =====
+const estudiante = {
+  nombre: "Manuel",
+  edad: 20,
+  carrera: "Desarrollo de Aplicaciones Web",
+  mostrarInfo() {
+    console.log(`Nombre: ${this.nombre}, Edad: ${this.edad}, Carrera: ${this.carrera}`);
+  },
+};
+
+estudiante.mostrarInfo();
+estudiante.edad = 21;
+estudiante.mostrarInfo();
 
