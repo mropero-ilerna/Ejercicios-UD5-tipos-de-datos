@@ -23,4 +23,10 @@
  */
 
 // ===== TU CÓDIGO =====
+const numeros = [10, 20, 30, 40, 50];
+const suma = numeros.reduce((acumulado, numero) => acumulado + numero, 0);
+const producto = numeros.reduce((acumulado, numero) => acumulado * numero, 1);
+
+console.log(suma);
+console.log(producto);
 
