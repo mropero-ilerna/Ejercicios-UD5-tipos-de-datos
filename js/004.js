@@ -25,4 +25,13 @@
  */
 
 // ===== TU CÓDIGO =====
+const numero = 3.14159;
+const redondeado = Math.round(numero);
+const haciaArriba = Math.ceil(numero);
+const haciaAbajo = Math.floor(numero);
+
+// round redondea al entero más cercano; ceil sube al entero siguiente y floor baja al anterior.
+console.log(redondeado);
+console.log(haciaArriba);
+console.log(haciaAbajo);
 
