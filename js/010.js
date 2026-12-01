@@ -22,4 +22,19 @@
  */
 
 // ===== TU CÓDIGO =====
+const empresa = {
+  nombre: "TecnoSoluciones",
+  ubicacion: {
+    pais: "España",
+    ciudad: "Madrid",
+  },
+  empleados: [
+    { nombre: "Ana García", puesto: "Desarrolladora" },
+    { nombre: "Luis Pérez", puesto: "Diseñador" },
+  ],
+};
+
+console.log(empresa.ubicacion.ciudad);
+empresa.empleados.push({ nombre: "María López", puesto: "Analista" });
+console.log(empresa.empleados);
 
