@@ -28,3 +28,16 @@
 
 // ===== TU CÓDIGO =====
 
+/*
+ * Los decimales se almacenan en formato binario, y 6.35 no se puede representar
+ * exactamente: su valor almacenado queda ligeramente por debajo de 6.35.
+ * toFixed redondea ese valor real almacenado, por eso devuelve "6.3".
+ * Al multiplicarlo por 10, en este caso se obtiene 63.5; redondeamos a entero
+ * y dividimos entre 10 para obtener un number con un decimal.
+ */
+function redondear(numero) {
+  return Math.round(numero * 10) / 10;
+}
+
+alert(redondear(6.35));
+
