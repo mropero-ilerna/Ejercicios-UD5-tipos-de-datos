@@ -20,3 +20,11 @@
 
 // ===== TU CÓDIGO =====
 
+/*
+ * JavaScript representa los números de tipo Number usando IEEE 754 de doble
+ * precisión. Por eso no puede representar exactamente todos los enteros
+ * grandes: este literal se redondea al valor representable más cercano,
+ * 10000000000000000, y ese es el valor que muestra alert.
+ */
+alert(9999999999999999);
+
