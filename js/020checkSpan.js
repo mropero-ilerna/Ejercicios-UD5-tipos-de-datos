@@ -27,3 +27,12 @@
 
 // ===== TU CÓDIGO =====
 
+function checkSpam(str) {
+  const lowerCaseStr = str.toLowerCase();
+  return lowerCaseStr.includes("viagra") || lowerCaseStr.includes("xxx");
+}
+
+console.log(checkSpam("compra ViAgRA ahora"));
+console.log(checkSpam("xxxxx gratis"));
+console.log(checkSpam("coneja inocente"));
+
