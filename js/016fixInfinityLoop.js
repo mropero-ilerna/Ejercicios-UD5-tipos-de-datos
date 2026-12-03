@@ -25,3 +25,14 @@
 
 // ===== TU CÓDIGO =====
 
+/*
+ * Los números decimales como 0.2 no se representan exactamente en binario.
+ * Al sumarlo repetidamente, i no llega a ser exactamente 10, por lo que la
+ * condición i != 10 sigue siendo verdadera. Usamos un contador entero para
+ * controlar los 50 pasos y calculamos cada valor dividiéndolo entre 5.
+ */
+const valores = [0];
+for (let paso = 1; paso <= 50; paso++) {
+  valores.push(paso / 5);
+}
+
